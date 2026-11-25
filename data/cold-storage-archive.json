@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-10-25",
+    "updated": "2026-11-25",
     "source": "USDA NASS Cold Storage report (manual seed) + Quick Stats API",
     "units": "1000 lb",
     "note": "Values in 1000 lb. Dashboard multiplies by 1000 for display. Run scripts/fetch-usda.py --backfill 60 to populate historical snapshots."
@@ -2005,6 +2005,30 @@
         "peas_green": 207628,
         "spinach": 21041,
         "broccoli": 15084
+      }
+    },
+    {
+      "observationDate": "2026-10-31",
+      "commodities": {
+        "total_frozen_red_meat": 17982,
+        "pork_hams": 128269,
+        "pork_ribs": 71357,
+        "pork_loins": 41468,
+        "pork_butts": 24577,
+        "pork_trimmings": 27285,
+        "beef_boneless": 379649,
+        "beef_bone_in": 41202,
+        "strawberries": 193645,
+        "blueberries": 274024,
+        "raspberries": 62343,
+        "cherries_tart": 35435,
+        "sweet_corn_cut": 640485,
+        "sweet_corn_cob": 424180,
+        "beans_green": 228933,
+        "carrots": 82628,
+        "peas_green": 200057,
+        "spinach": 19217,
+        "broccoli": 16206
       }
     }
   ]
